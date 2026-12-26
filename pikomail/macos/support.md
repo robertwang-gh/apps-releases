@@ -1,6 +1,6 @@
 # Piko Mail for Mac · Support
 
-**Mac App Store edition** · SpeedySteam · [Privacy policy](privacy.md)
+**Mac App Store edition** · SpeedyStream · [Privacy policy](privacy.md)
 
 [Email support](mailto:speedystreamllc@gmail.com) at **speedystreamllc@gmail.com**. Include your macOS version, Piko Mail version, what you tried and what happened. For a sign-in issue, include only the hostname shown in the status bar. Omit passwords, verification codes, full sign-in links and private mail. Remove account details from any screenshots.
 
@@ -24,4 +24,4 @@ Version 1.2.1 requires a Mac with Apple silicon, macOS 14 or later, an internet 
 
 **Calls or attachments fail.** Check camera and microphone permissions in **System Settings → Privacy & Security**. If you enabled **Mail and Calendar Only**, turn it off in the Piko Mail menu and restart the app before trying a call. Some features require a supported browser.
 
-Piko Mail is an independent client. Google manages email delivery, calendar synchronization and [account recovery](https://accounts.google.com/signin/recovery). SpeedySteam cannot reset your Google password.
+Piko Mail is an independent client. Google manages email delivery, calendar synchronization and [account recovery](https://accounts.google.com/signin/recovery). SpeedyStream cannot reset your Google password.
